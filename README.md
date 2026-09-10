@@ -25,10 +25,13 @@ Three SSRN working papers on AI-driven and quantum-augmented risk:
 - [Risk Intelligence — A New Era for Institutional Finance](https://ssrn.com/abstract=6615841) — 2026
 - [Risk Intelligence — A New Era for Capital Markets](https://ssrn.com/abstract=6584378) — 2026
 
-Essay: [*Deployable Trust: A Practitioner Reads Dario Amodei's "Machines of Loving Grace"*](https://capmarkets-ai.com/essays/deployable-trust/) — on why adoption moves at the speed institutions can validate what they deploy.
+**Essays** — a practitioner reads Dario Amodei ([all essays](https://capmarkets-ai.com/essays/)):
+
+- [*Buying Time: A Practitioner Reads Dario Amodei's "The Adolescence of Technology"*](https://capmarkets-ai.com/essays/buying-time/) — on why "diffusion merely buys time" has it backwards: buying time is what institutions are for.
+- [*Deployable Trust: A Practitioner Reads Dario Amodei's "Machines of Loving Grace"*](https://capmarkets-ai.com/essays/deployable-trust/) — on why adoption moves at the speed institutions can validate what they deploy.
 
 ## How I build
 
 Claude API · Claude Code · MCP servers · multi-agent orchestration with tool use and structured outputs · evaluation frameworks · human-in-the-loop escalation that always terminates cleanly · Python · Kubernetes · Redis · multi-cloud
 
-**Elsewhere:** [capmarkets-ai.com](https://capmarkets-ai.com) · [LinkedIn]www.linkedin.com/in/anantha-padmanabhan-a015502 · [Google Scholar](https://scholar.google.com/citations?user=S67Qg4oAAAAJ)
+**Elsewhere:** [capmarkets-ai.com](https://capmarkets-ai.com) · [LinkedIn](https://www.linkedin.com/in/anantha-padmanabhan-a015502) · [Google Scholar](https://scholar.google.com/citations?user=S67Qg4oAAAAJ)
