@@ -4,7 +4,7 @@
 
 Twenty years selling, architecting, and delivering enterprise risk platforms to tier-1 institutions (CME, Citigroup, HSBC, HKMA, SGX) — now shipping agentic systems on the Anthropic Claude API, built for the standard a bank's model-risk function can validate: **deterministic guardrails underneath, agents on top, a human in the loop.**
 
-Claude Certified Architect – Foundations (Anthropic, 2026) · Professional tier in progress
+Claude Certified Architect – Foundations (https://www.credly.com/badges/07e66ac9-2cad-4f58-849b-e0efc9c55d8e/public_url)(Anthropic, 2026) · Professional tier in progress
 
 ---
 
