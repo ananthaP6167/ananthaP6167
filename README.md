@@ -31,4 +31,4 @@ Essay: [*Deployable Trust: A Practitioner Reads Dario Amodei's "Machines of Lovi
 
 Claude API · Claude Code · MCP servers · multi-agent orchestration with tool use and structured outputs · evaluation frameworks · human-in-the-loop escalation that always terminates cleanly · Python · Kubernetes · Redis · multi-cloud
 
-**Elsewhere:** [capmarkets-ai.com](https://capmarkets-ai.com) · [LinkedIn](https://www.linkedin.com/in/anantha-padmanabhan) · [Google Scholar](https://scholar.google.com/citations?user=S67Qg4oAAAAJ)
+**Elsewhere:** [capmarkets-ai.com](https://capmarkets-ai.com) · [LinkedIn]www.linkedin.com/in/anantha-padmanabhan-a015502 · [Google Scholar](https://scholar.google.com/citations?user=S67Qg4oAAAAJ)
